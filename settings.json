@@ -32,14 +32,7 @@
         "cljs": "nil"
       }
     },
-    "calva.myCljAliases": [
-      ":1.12",
-      ":1.13",
-      ":repl",
-      ":portal",
-    ],
     "calva.outputDestinations": {
-
       "evalResults": ["output-sidebar", "terminal"],
       "evalOutput": "terminal",
       "otherOutput": "terminal"
@@ -329,7 +322,7 @@
     "calva.jackInDependencyVersions": {
       "nrepl": "1.8.0",
       "cider/piggieback": "0.8.0",
-      "cider-nrepl": "0.64.0"
+      "cider-nrepl": "0.65.1"
     },
     "chat.subagents.allowInvocationsFromSubagents": true,
     "atlascode.rovodev.showEntitlementNotifications": false,
@@ -351,12 +344,11 @@
     "atlascode.jira.statusbar.showProduct": false,
     "github.copilot.chat.switchAgent.enabled": true,
     "github.copilot.chat.agent.backgroundTodoAgent.enabled": true,
-    "chat.agent.sandbox.enabled": "on",
     "files.trimTrailingWhitespaceInRegexAndStrings": false,
     "chat.tools.compressOutput.enabled": true,
     "chat.autopilot.advanced.enabled": true,
     "[markdown]": {
-      "diffEditor.ignoreTrimWhitespace": true
+      "diffEditor.ignoreTrimWhitespace": false
     },
     "calva.clojureLspVersion": "nightly",
     "chat.customizations.promptMigration.enabled": true,
@@ -383,4 +375,8 @@
     "chat.agent.sandbox.network.allowNetwork": true,
     "task.allowAutomaticTasks": "on",
     "multiDiffEditor.experimental.fileList": true,
+    "chat.agentHost.mcpSkills.enabled": true,
+    "zenMode.hideLineNumbers": false,
+    "search.showLineNumbers": true,
+    "chat.viewSessions.openChatIn": "editorArea",
 }
